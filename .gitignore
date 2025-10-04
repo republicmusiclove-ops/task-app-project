@@ -5,6 +5,9 @@
 /.pnp
 .pnp.js
 .yarn/install-state.gz
+.yarnrc.yml
+.yarn/*
+yarn.lock
 
 # testing
 /coverage
